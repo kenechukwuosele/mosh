@@ -7,7 +7,11 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 app.get("/", (req: Request, res: Response) => { 
-    res.send("HELLO");
+    res.send("hiya");
+});
+
+app.get("/api/hello", (req: Request, res: Response) => { 
+    res.json({ message: "Hello, World!" });
 });
 
 // Added app.listen to make the server actually run
